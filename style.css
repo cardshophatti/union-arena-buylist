@@ -535,3 +535,10 @@ td {
 
   border-radius: 4px;
 }
+
+.buylist-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 12px;
+}
